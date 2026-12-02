@@ -4599,7 +4599,7 @@ dependencies = [
 [[package]]
 name = "rustp2p-core"
 version = "0.1.1"
-source = "git+https://github.com/rustp2p/rustp2p#ccf40e55e9b0b0c903585e4f20f79319774d1ca4"
+source = "git+https://github.com/rustp2p/rustp2p#7d3ac1d9416e578abd57455fba1b0d461d5328e8"
 dependencies = [
  "bytes",
  "dashmap",
