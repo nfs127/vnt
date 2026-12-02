@@ -13,7 +13,7 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - name: Update rustp2p
         run: cargo update -p rustp2p-core
-      - name: Build
+      - name: Build vnt2_cli
         run: cargo build --release --bin vnt2_cli --features vnt-ipc
       - uses: actions/upload-artifact@v6
         with:
