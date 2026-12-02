@@ -11,7 +11,9 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@stable
-      - name: Build vnt2_cli
+      - name: Update rustp2p
+        run: cargo update -p rustp2p-core
+      - name: Build
         run: cargo build --release --bin vnt2_cli --features vnt-ipc
       - uses: actions/upload-artifact@v6
         with:
